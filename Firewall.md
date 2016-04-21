@@ -16,8 +16,8 @@ It will send all ip there is black listet.
 To show all ip there is temporary bannet send
 > /show ip ban
 
-If you want to see when a ip ban will be deleted send
-> /show ip remove [ip]
+If you want to see data about a ban send this and you get nearly all data about the ban
+> /show ip info [ip]
 
 To delete a ip ban
 > /delete ip [ip]
