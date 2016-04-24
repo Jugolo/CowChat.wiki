@@ -1,14 +1,13 @@
-where Firewall controle all incomming trafik Defender controle all think there happens inside the chat.
-the defender can contact Firewall for ip ban a user if the user trigger defenders defend system. it could be login with wrong username and/or password to many times. or use words there is deniad to many times. 
+The defender system works as gaurd for you safty.
 
+It listen in all incomming trafik there is let pass from Firewall. It create a count for each ip.
+The count rules is vary simpel every step the user do would ingress or decrees the number. If the number is equels or lower end 0 it will result in ip ban 10 min for 0.00001. The count stop if the count is 1 and can in this stade only be less. 
 
-as firewall defender has also commands you can use. 
+As firewall there is command you can use.
+If you want to ahow the count for user send this command
+> /show defender count [nick]
 
-For show user trigger count
-> /show defender trigger [nick]
-there show a number if the number is lower end 0 ther user is banned or it will show max 1
-the number is used to control how bad the user is.
+If you want to unset the count and set the defecult count (0.5) use this command
+> /unset defender [nick]
 
-if you want to change the count for a user type
-> /set defender trigger [nick] [number]
-Wee wil not do it if wee whas you but it is create to test case
+This is the few command you can use. If you want to show bans the defender has createt you need to see how firewall is used
