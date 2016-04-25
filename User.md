@@ -16,5 +16,6 @@ It can be importens to see all users channel so you can use this command
 
 If you want to se if the user is online
 >/show onlinestatus [nick]
+
 It will return Online or Offline.
 In ajax chat it means he has been in the page in the last 5 minutes or in websocket of the connection is active.
