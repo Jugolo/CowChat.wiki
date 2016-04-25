@@ -29,4 +29,4 @@ For append member to a group
 >/append SystemGroup [nick] [to]
 
 For see members in a group
-/show SystemGroup members [name]
+>/show SystemGroup members [name]
