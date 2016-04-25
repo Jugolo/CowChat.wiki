@@ -8,13 +8,13 @@ Create a group
 
 Delete a group (you can not delete the group you are in
 [to] is the group all members in the group is moved to.
->/delete SystemGroup group [name]
+>/delete SystemGroup group [name] [to]
 
 See the access list for a group
 >/show SystemGroup access [group]
 
 Append access to system group 
->/append SystemGroup [name] [access]
+>/append SystemGroup access [name] [access]
 
 Remove access from group
 >/delete SystemGroup access [name] [access]
@@ -25,3 +25,8 @@ For get a system group id (uses if you want to change default group)
 The system is put users in default group you canot delte the group so you need to switch the group to another
 >/config startGroup [id]
 
+For append member to a group
+>/append SystemGroup [nick] [to]
+
+For see members in a group
+/show SystemGroup members [name]
