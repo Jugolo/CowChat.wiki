@@ -6,8 +6,7 @@ There is a couple of command you can use to handle the UserGroup here is the lis
 Create a group
 >/create UserGroup [name]
 
-Delete a group (you can not delete the group you are in
-[to] is the group all members in the group is moved to.
+Delete a group. if the group has members the group will not be deleted!. 
 >/delete UserGroup group [name] [to]
 
 See the access list for a group
