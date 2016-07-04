@@ -7,7 +7,7 @@ If you login with a admin account you can type /ban ip [nick] [time]
 The server will se you wich to ip ban a user and get the ip from the nick. It will after that say to firewall to ban the ip in [time] after that time the user can access the chat. If time is -1 the ban is never removed from the firewall.
 
 If you want to see all black listet ip you should send the command
-> /show ip blacklist
+> /show ip blacklisted
 
 If you want to se ip the firewall not should handled send the command
 > /show ip whitelisted
