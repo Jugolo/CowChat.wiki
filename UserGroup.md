@@ -7,7 +7,7 @@ Create a group
 >/create UserGroup [name]
 
 Delete a group. if the group has members the group will not be deleted!. 
->/delete UserGroup group [name] [to]
+>/delete UserGroup group [name]
 
 See the access list for a group
 >/show UserGroup access [group]
