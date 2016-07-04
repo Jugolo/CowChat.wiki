@@ -25,7 +25,7 @@ The system is put users in default group you cant delete the group so you need t
 >/config startGroup [id]
 
 For append member to a group
->/append UserGroup [nick] [to]
+>/append UserGroup user [nick] [to]
 
 For see members in a group
 >/show UserGroup members [name]
