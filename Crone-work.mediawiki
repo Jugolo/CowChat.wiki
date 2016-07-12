@@ -1,0 +1,7 @@
+You can add crone work to the system.
+
+The cronwork in system work as there are two files. One class to install or uninstall and one to be called. 
+
+To append a cronework you need to link to install files. 
+
+Let say you plugin cronework is "inc/plugin/test/cron/setup.php" you can add it as 
