@@ -1,0 +1,1 @@
+Here you can read about ChatScript when uses to install plugin
