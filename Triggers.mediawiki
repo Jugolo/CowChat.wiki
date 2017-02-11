@@ -10,5 +10,6 @@
 | V1.1
 |-
 | system.user.create
+| Trigger when there are a user has created
 | V1.1
 |}
