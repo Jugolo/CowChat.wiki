@@ -1,0 +1,14 @@
+{|
+|+ List of triggers you can use
+|-
+! Code
+! Dec
+! Created
+|-
+| client.loaded
+| When the client data is set up and ready.
+| V1.1
+|-
+| system.user.create
+| V1.1
+|}
