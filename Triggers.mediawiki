@@ -20,4 +20,8 @@
 | system.user.login
 | Trigger when a user has login (from login page)
 | V1.2
+|-
+| system.user.autologin
+| Trigger when user is autologin
+| V1.5
 |}
